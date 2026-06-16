@@ -1,0 +1,29 @@
+# MATLAB files
+*.asv
+*.m~
+*.mat
+*.mex*
+*.p
+*.slx3
+*.slxp
+*.ufdb
+*.fig
+*.log
+
+# MATLAB Compiler / Builder
+*.ctf
+*.dll
+*.exe
+*.exp
+*.lib
+*.map
+*.o
+*.obj
+
+# MATLAB Desktop files
+.matlab/
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
